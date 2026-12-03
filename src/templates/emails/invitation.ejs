@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Shortly Invitation</title>
+</head>
+
+<body style="margin:0; padding:30px; background:#f4f4f7; font-family:Arial,sans-serif;">
+
+    <div style="max-width:550px; margin:auto; background:#ffffff; padding:35px; border-radius:10px;">
+
+        <h1 style="color:#2563eb;">Shortly</h1>
+
+        <h2>You're invited!</h2>
+
+        <p>Hello,</p>
+
+        <p>
+            You have been invited to join
+            <strong><%= companyName %></strong>
+            on Shortly.
+        </p>
+
+        <p>
+            Click the button below to accept your invitation
+            and create your account.
+        </p>
+        <div style="margin:30px 0;">
+            <a href="<%= inviteLink %>"
+               style="background:#2563eb; color:white; padding:14px 25px;
+               text-decoration:none; border-radius:6px;">
+                Accept Invitation
+            </a>
+        </div>
+
+        <p>
+            This invitation expires in
+            <strong>24 hours</strong>.
+        </p>
+
+        <p style="color:#777; font-size:13px;">
+            If you weren't expecting this invitation, you can ignore this email.
+        </p>
+
+        <hr style="border:0; border-top:1px solid #eee;">
+
+        <p style="color:#999; font-size:12px;">
+            © <%= new Date().getFullYear() %> Shortly. All rights reserved.
+        </p>
+
+    </div>
+
+</body>
+</html>
