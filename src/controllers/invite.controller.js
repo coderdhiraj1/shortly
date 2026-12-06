@@ -72,7 +72,7 @@ const invite = async (req, res) => {
 
     // send email
     const link = process.env.APP_URL+`?token=`+invite.token;
-    await sendInvitationEmail(req.body.emailId, req.body.companyName, link)
+    await sendInvitationEmail({email: req.body.emailId, companyName: req.body.companyName, inviteLink: link});
 
     return res.json({
         success: true,

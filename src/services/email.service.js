@@ -12,6 +12,8 @@ export const sendInvitationEmail = async ({
     inviteLink
 }) => {
 
+    console.log("Sending invitation email to:", email, "for company:", companyName, "with invite link:", inviteLink);
+
     const templatePath = path.join(
         __dirname,
         "../templates/emails/invitation.ejs"
